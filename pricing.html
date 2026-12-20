@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing & membership — BrightSmile Dental</title><meta name="description" content="Full BrightSmile Dental price list, cost estimator with monthly instalments, and membership plans from $19 a month.">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=JSON.parse(localStorage.getItem("bs_theme"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="pricing.html">
+<header class="site" id="siteHeader"></header>
+<section class="page-head"><div class="wrap">
+<p class="eyebrow">Pricing</p><h1>Clear prices. No surprises. Ever.</h1>
+<p class="muted" style="max-width:640px">Every treatment price published, a cost estimator with instalments, and membership plans that make routine care cheaper than skipping it.</p>
+</div></section>
+
+<section class="block" style="padding-top:36px"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">Price list</p><h2>All treatments</h2></div></div>
+<div style="overflow-x:auto"><table class="price-table"><thead><tr><th>Treatment</th><th>Category</th><th>Time</th><th>Price</th><th></th></tr></thead>
+<tbody id="priceRows"></tbody></table></div>
+<p class="small muted">Prices confirmed in writing after examination. Members save 10–25% on every line above.</p>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">Cost estimator</p><h2>What will my treatment cost?</h2></div></div>
+<div class="dash-grid">
+<div class="form-card">
+<div class="field"><label for="estTreatment">Treatment</label><select id="estTreatment"></select></div>
+<div class="grid-2">
+<div class="field"><label for="estQty">How many teeth / units</label><input id="estQty" type="number" min="1" max="10" value="1"></div>
+<div class="field"><label for="estMonths">Pay monthly over</label><select id="estMonths">
+<option value="6">6 months</option><option value="12" selected>12 months</option>
+<option value="18">18 months</option><option value="24">24 months</option></select></div>
+</div>
+<label class="checkline" style="padding:8px 0"><input type="checkbox" id="estSedation"> <span>Add sedation for a fully relaxed visit (+$180)</span></label>
+<label class="checkline" style="padding:8px 0"><input type="checkbox" id="estPremium"> <span>Premium material upgrade (+15%) — highest-grade porcelain / composite</span></label>
+<p class="small muted">Membership discount applies automatically if you have joined a plan below.</p>
+</div>
+<div class="summary-box" id="estOut"></div>
+</div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">Membership</p><h2>Care that pays for itself</h2></div></div>
+<div class="grid-3" id="planGrid"></div>
+<p class="small muted" style="margin-top:16px">Join in one tap — member prices apply immediately across the site and at booking. Cancel any time from this page; no lock-in, no exit fees.</p>
+</div></section>
+
+<footer class="site" id="siteFooter"></footer>
+<script src="app.js"></script>
+</body></html>

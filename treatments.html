@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treatments & prices — BrightSmile Dental</title><meta name="description" content="All 18 BrightSmile Dental treatments with clear prices: general, cosmetic, orthodontics, implants, kids and emergency care.">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=JSON.parse(localStorage.getItem("bs_theme"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="treatments.html">
+<header class="site" id="siteHeader"></header>
+<section class="page-head"><div class="wrap">
+<p class="eyebrow">Treatments</p><h1>Every treatment, every price, up front</h1>
+<p class="muted" style="max-width:640px">Search by name or concern, filter by category, and sort by price, rating or duration. The price you see is the price on your written plan — members save a further 10–25%.</p>
+</div></section>
+<section class="block" style="padding-top:36px"><div class="wrap">
+<div class="toolbar">
+<div class="grow"><label for="treatSearch">Search treatments</label><input id="treatSearch" placeholder="Try whitening, pain, kids, implant…"></div>
+<div><label for="treatSort">Sort by</label><select id="treatSort">
+<option value="featured">Featured</option><option value="price-asc">Price: low to high</option>
+<option value="price-desc">Price: high to low</option><option value="rating">Highest rated</option>
+<option value="duration">Shortest visit</option></select></div>
+</div>
+<div class="chips" id="catChips"></div>
+<p class="muted small" id="treatCount"></p>
+<div class="grid" id="treatGrid"></div>
+<div class="cta-band" style="margin-top:44px"><div><h2>Not sure what you need?</h2>
+<p style="color:#d7ece7;max-width:520px">Start with a new patient exam — full check, X-rays and a written plan for $89. Or take the 60-second smile quiz.</p></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="book.html?treatment=new-patient-exam">Book an exam</a><a class="btn ghost" href="smile.html" style="color:#fff;border-color:#fff">Smile quiz</a></div></div>
+</div></section>
+<footer class="site" id="siteFooter"></footer>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact, locations & insurance — BrightSmile Dental</title><meta name="description" content="Contact BrightSmile Dental, find our three clinics and hours, and check your insurance coverage.">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=JSON.parse(localStorage.getItem("bs_theme"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="contact.html">
+<header class="site" id="siteHeader"></header>
+<section class="page-head"><div class="wrap">
+<p class="eyebrow">Contact</p><h1>Talk to a human at BrightSmile</h1>
+<p class="muted" style="max-width:620px">Call <a href="tel:+15550148800"><b>+1 (555) 014-8800</b></a>, send a message below, or check your insurance coverage before you book. We reply within one working day.</p>
+</div></section>
+
+<section class="block" style="padding-top:36px"><div class="wrap">
+<div class="grid" id="contactLocations"></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="dash-grid">
+<div class="form-card"><h2 style="font-size:1.5rem">Send us a message</h2>
+<form id="contactForm" novalidate>
+<div class="grid-2">
+<div class="field"><label for="ctName">Your name</label><input id="ctName" placeholder="e.g. Jordan Mitchell"><p class="err">Please enter your name.</p></div>
+<div class="field"><label for="ctEmail">Email</label><input id="ctEmail" type="email" placeholder="you@example.com"><p class="err">Please enter a valid email address.</p></div>
+</div>
+<div class="field"><label for="ctTopic">Topic</label><select id="ctTopic">
+<option>Booking help</option><option>Treatment question</option><option>Insurance &amp; billing</option>
+<option>Membership</option><option>Feedback</option><option>Something else</option></select></div>
+<div class="field"><label for="ctMsg">Message</label><textarea id="ctMsg" rows="5" placeholder="How can we help?"></textarea><p class="err">Please write a little more (at least 10 characters).</p></div>
+<button class="btn" type="submit">Send message</button>
+</form></div>
+<div>
+<div class="form-card"><h2 style="font-size:1.5rem">Insurance checker</h2>
+<p class="muted">Select your insurer to see typical coverage at BrightSmile. We bill all major insurers directly.</p>
+<div class="field"><label for="insurerSelect">Your insurer</label><select id="insurerSelect"></select></div>
+<div id="insuranceOut"></div></div>
+<div class="panel" style="margin-top:22px"><h3>Prefer to talk?</h3>
+<p class="muted">Riverside: <a href="tel:+15550148800">+1 (555) 014-8800</a><br>
+Northgate: <a href="tel:+15550148812">+1 (555) 014-8812</a><br>
+Harborview: <a href="tel:+15550148825">+1 (555) 014-8825</a><br>
+Email: hello@brightsmile.dental</p>
+<p class="small muted">In pain outside opening hours? Book the first emergency slot online and follow the guidance on our <a href="emergency.html">emergency page</a>.</p></div>
+</div>
+</div></div></section>
+
+<footer class="site" id="siteFooter"></footer>
+<script src="app.js"></script>
+</body></html>

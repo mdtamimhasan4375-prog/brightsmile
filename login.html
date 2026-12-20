@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in — BrightSmile Dental</title><meta name="description" content="Log in to your BrightSmile Dental account to manage appointments, family members and membership.">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=JSON.parse(localStorage.getItem("bs_theme"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="login.html">
+<header class="site" id="siteHeader"></header>
+<section class="block"><div class="wrap"><div class="auth-wrap">
+<div class="form-card">
+<p class="eyebrow">Welcome back</p><h1 style="font-size:2rem">Log in to BrightSmile</h1>
+<p class="muted">Manage appointments, your treatment plan, family members and membership in one place.</p>
+<form id="loginForm" novalidate>
+<div class="field"><label for="liEmail">Email</label><input id="liEmail" type="email" placeholder="you@example.com" autocomplete="email"></div>
+<div class="field"><label for="liPass">Password</label><input id="liPass" type="password" placeholder="Your password" autocomplete="current-password"></div>
+<button class="btn" type="submit" style="width:100%">Log in</button>
+</form>
+<p class="small" style="margin-top:16px"><a href="forgot.html">Forgot your password?</a></p>
+<p class="small muted">New to BrightSmile? <a href="signup.html">Create a free account</a> — it takes a minute and your bookings, plan and member prices follow you everywhere.</p>
+</div>
+<img src="images/patient-chair.jpg" alt="Patient smiling in a BrightSmile treatment chair" style="border-radius:28px;margin-top:22px;height:240px;width:100%;object-fit:cover">
+</div></div></section>
+<footer class="site" id="siteFooter"></footer>
+<script src="app.js"></script>
+</body></html>
